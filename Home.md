@@ -20,9 +20,9 @@
 2. チームと役割
 ```
 おおまかな担当
-aoyagi.                  auth
-shimaさん           chat
-muramatuさん. game
+aoyagiさん auth
+shimaさん chat
+muramatuさん game
 
 基盤作成後は、各タスクごとに担当
 ```
