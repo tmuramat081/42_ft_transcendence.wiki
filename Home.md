@@ -16,9 +16,8 @@
 🔺 ライブチャット
 🔸 ゲームのカスタマイズオプション
 ```
-2. 開始方法
 
-3. チームと役割
+2. チームと役割
 ```
 おおまかな担当
 aoyagi.                  auth
@@ -28,10 +27,14 @@ muramatuさん. game
 基盤作成後は、各タスクごとに担当
 ```
 
-4. プロジェクト管理
+3. プロジェクト管理
+- [ブランチ戦略](https://github.com/tmuramat081/42_ft_transcendence/wiki/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%88%A6%E7%95%A5)
 
 5. 開発ガイドライン
 
 6. ドキュメントとリソース
+- [タスク一覧](https://docs.google.com/spreadsheets/d/17SWGUKX4Rh3aS0sPDIBBc0QwPVcfpZslG_uySe-1Ea0/edit#gid=886701005)
+- [DB設計](https://dbdiagram.io/d/transcendence-65475c857d8bbd646581d74b)
+- [ワイヤフレーム](https://www.figma.com/file/WqWtLaveJF7fD6os0ABUde/Transcendence?type=design&node-id=1669-162202&mode=design&t=H3b64NdgTdA8aAvs-0)
 
 7. FAQ
